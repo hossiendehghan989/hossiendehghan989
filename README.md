@@ -59,6 +59,19 @@ I am extending this work through focused contributions to **Python, forecasting,
 - maintainable APIs and documentation;
 - regression coverage for edge cases and failure paths.
 
+### Current contributions (in review)
+
+Deep, tested fixes in hard AI-infrastructure projects — each opened as a draft pull request with fail-before / pass-after regression tests:
+
+- [PyTorch #208614](https://github.com/pytorch/pytorch/pull/208614) — Fix NaN gradients from `F.linear_cross_entropy` when every target is ignored
+- [Triton #13172](https://github.com/triton-lang/triton/pull/13172) — Drain all async compiles on exit and clean up after finalize failures
+- [vLLM #72929](https://github.com/vllm-project/vllm/pull/72929) — Bound prefix-cache lookup by available block hashes
+- [FlashInfer #10580](https://github.com/flashinfer-ai/flashinfer/pull/10580) — Load JIT modules outside the FileLock to avoid multi-GPU deadlock
+- [SGLang #56535](https://github.com/sgl-project/sglang/pull/56535) — Preserve explicit normalizer kwargs in the v5 tokenizer component fix
+- [Dynamo #20405](https://github.com/ai-dynamo/dynamo/pull/20405) — Skip framing special tokens for guided JSON content
+
+Plus 40+ evidence-based technical reviews posted across PyPSA, OR-Tools, and skforecast.
+
 ### Selected public contribution
 
 - [GPT-OSS AB/CD parser fix](https://github.com/openai/gpt-oss/pull/319): preventing malformed or ambiguous model outputs from becoming guessed evaluation answers.
@@ -82,6 +95,13 @@ I also contribute detailed, evidence-based reviews of open-source AI tooling, se
   <img src="https://img.shields.io/badge/Streamlit-071A2B?style=flat-square&logo=streamlit&logoColor=F4B942" alt="Streamlit" />
   <img src="https://img.shields.io/badge/Docker-071A2B?style=flat-square&logo=docker&logoColor=9FE7E0" alt="Docker" />
   <img src="https://img.shields.io/badge/GitHub_Actions-071A2B?style=flat-square&logo=githubactions&logoColor=F4B942" alt="GitHub Actions" />
+</p>
+
+## GitHub activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=hossiendehghan989&show_icons=true&bg_color=071A2B&title_color=F4B942&text_color=9FE7E0&icon_color=F4B942&hide_border=true" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hossiendehghan989&layout=compact&bg_color=071A2B&title_color=F4B942&text_color=9FE7E0&hide_border=true" alt="Top languages" />
 </p>
 
 <details>
