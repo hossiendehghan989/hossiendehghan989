@@ -1,23 +1,29 @@
-# Hossein Dehghan
-
-Industrial Engineer building **practical AI decision systems for energy and industrial operations**.
-
-I work at the intersection of **forecasting, optimization, financial modeling, and reliable software delivery**—turning messy operational data into transparent, testable decisions.
-
-**LinkedIn:** [Connect with me](https://www.linkedin.com/in/hossien-dehghan-524683442/)
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=HOSSEIN%20DEHGHAN&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=AI%20%26%20SYSTEMS%20ENGINEER&descSize=16&descAlignY=55&animation=fadeIn" width="100%" />
 
 <p align="center">
   <img src="./profile-banner-animated-24f.gif" alt="Abstract AI, energy systems, and industrial decision intelligence banner" width="100%" />
 </p>
 
-## What I build
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=a371f7&center=true&vCenter=true&width=600&lines=Applied+AI+Decision+Systems;Forecasting+%C2%B7+Optimization+%C2%B7+Energy+Intelligence" alt="Applied AI Decision Systems — Forecasting · Optimization · Energy Intelligence" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/hossien-dehghan-524683442/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.kaggle.com/hossiendehghan"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+</p>
+
+Industrial Engineer building **practical AI decision systems for energy and industrial operations**.
+
+I work at the intersection of **forecasting, optimization, financial modeling, and reliable software delivery** — turning messy operational data into transparent, testable decisions.
+
+## ⚡ What I build
 
 - **Energy & industrial intelligence:** forecasting, scenario analysis, constrained optimization, and operational analytics.
 - **Decision-support systems:** explainable assumptions, downside-aware modeling, uncertainty analysis, and auditable outputs.
 - **Applied ML infrastructure:** reproducible Python workflows, evaluation discipline, API delivery, and maintainable data products.
 
-## Selected work
+## 🧠 Selected work
 
 <table>
   <tr>
@@ -50,7 +56,7 @@ I work at the intersection of **forecasting, optimization, financial modeling, a
   </tr>
 </table>
 
-## Open-source focus
+## 🔭 Open-source focus
 
 I am extending this work through focused contributions to **Python, forecasting, scientific computing, energy systems, practical ML infrastructure, and trustworthy AI tooling**. I prefer changes that are small enough to review and strong enough to keep:
 
@@ -84,20 +90,13 @@ I also contribute detailed, evidence-based reviews of open-source AI tooling, se
   <img src="./profile-card-decision-systems.jpg" alt="Conceptual visual of forecasting, optimization, uncertainty, and secure AI decision systems" width="100%" />
 </p>
 
-## Technical foundation
+## 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-071A2B?style=flat-square&logo=python&logoColor=F4B942" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-071A2B?style=flat-square&logo=postgresql&logoColor=9FE7E0" alt="SQL" />
-  <img src="https://img.shields.io/badge/scikit--learn-071A2B?style=flat-square&logo=scikit-learn&logoColor=F4B942" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/XGBoost-071A2B?style=flat-square&logo=xgboost&logoColor=9FE7E0" alt="XGBoost" />
-  <img src="https://img.shields.io/badge/FastAPI-071A2B?style=flat-square&logo=fastapi&logoColor=9FE7D8" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Streamlit-071A2B?style=flat-square&logo=streamlit&logoColor=F4B942" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/Docker-071A2B?style=flat-square&logo=docker&logoColor=9FE7E0" alt="Docker" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-071A2B?style=flat-square&logo=githubactions&logoColor=F4B942" alt="GitHub Actions" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,linux,git,docker,fastapi,pytorch,tensorflow,sklearn,postgres,vscode,githubactions&theme=dark&perLine=7" alt="Python, C++, C, Linux, Git, Docker, FastAPI, PyTorch, TensorFlow, scikit-learn, PostgreSQL, VS Code, GitHub Actions" />
 </p>
 
-## GitHub activity
+## 📊 GitHub activity
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=hossiendehghan989&theme=github_dark" alt="GitHub stats" />
@@ -127,7 +126,7 @@ I value clear problem framing, trustworthy data, honest evaluation, and maintain
 
 </details>
 
-## Work with me
+## 🤝 Work with me
 
 I am open to thoughtful collaboration on applied AI, energy intelligence, forecasting, optimization, and transparent decision-support systems.
 
@@ -142,3 +141,5 @@ Please include a concrete use case, data boundary, metric, or reproducible examp
 <p align="center">
   <a href="https://github.com/hossiendehghan989?tab=repositories"><strong>Explore all repositories →</strong></a>
 </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" width="100%" />
