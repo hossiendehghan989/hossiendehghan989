@@ -1,11 +1,9 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=HOSSEIN%20DEHGHAN&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=AI%20AND%20SYSTEMS%20ENGINEER&descSize=16&descAlignY=55&animation=fadeIn" width="100%" />
-
 <p align="center">
-  <img src="./profile-banner-animated-24f.gif" alt="Abstract AI, energy systems, and industrial decision intelligence banner" width="100%" />
+  <img src="https://www.gitskins.com/api/section/hero?username=hossiendehghan989&theme=matrix&style=aura&avatar=https%3A%2F%2Fwww.gitskins.com%2Fapi%2Favatar%3Fusername%3Dhossiendehghan989%26theme%3Dmatrix%26family%3Doriginal%26originalVariant%3D1" alt="Hossein Dehghan — GitSkins Matrix persona card" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=a371f7&center=true&vCenter=true&width=600&lines=Applied+AI+Decision+Systems;Forecasting+%C2%B7+Optimization+%C2%B7+Energy+Intelligence" alt="Applied AI Decision Systems — Forecasting · Optimization · Energy Intelligence" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=22c55e&center=true&vCenter=true&width=600&lines=Applied+AI+Decision+Systems;Forecasting+%C2%B7+Optimization+%C2%B7+Energy+Intelligence" alt="Applied AI Decision Systems — Forecasting · Optimization · Energy Intelligence" />
 </p>
 
 <p align="center">
@@ -13,17 +11,17 @@
   <a href="https://www.kaggle.com/hossiendehghan"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
 </p>
 
-Industrial Engineer building **practical AI decision systems for energy and industrial operations**.
+> Industrial Engineer building **practical AI decision systems for energy and industrial operations**.
+>
+> I work at the intersection of **forecasting, optimization, financial modeling, and reliable software delivery** — turning messy operational data into transparent, testable decisions.
 
-I work at the intersection of **forecasting, optimization, financial modeling, and reliable software delivery** — turning messy operational data into transparent, testable decisions.
-
-## ⚡ What I build
+## $ what-i-build
 
 - **Energy & industrial intelligence:** forecasting, scenario analysis, constrained optimization, and operational analytics.
 - **Decision-support systems:** explainable assumptions, downside-aware modeling, uncertainty analysis, and auditable outputs.
 - **Applied ML infrastructure:** reproducible Python workflows, evaluation discipline, API delivery, and maintainable data products.
 
-## 🧠 Selected work
+## $ selected-work
 
 <table>
   <tr>
@@ -56,7 +54,7 @@ I work at the intersection of **forecasting, optimization, financial modeling, a
   </tr>
 </table>
 
-## 🔭 Open-source focus
+## $ open-source-focus
 
 I am extending this work through focused contributions to **Python, forecasting, scientific computing, energy systems, practical ML infrastructure, and trustworthy AI tooling**. I prefer changes that are small enough to review and strong enough to keep:
 
@@ -86,21 +84,20 @@ Plus 40+ evidence-based technical reviews posted across PyPSA, OR-Tools, and skf
 
 I also contribute detailed, evidence-based reviews of open-source AI tooling, separating confirmed defects from security risks and improvement suggestions. Recent examples include reviews of [shell allowlist enforcement](https://github.com/anthropics/claude-quickstarts/pull/496), [path-sandbox boundaries](https://github.com/anthropics/claude-cookbooks/pull/883), and [loopback-only development authentication](https://github.com/anthropics/financial-services/issues/362).
 
+## $ tech-stack
+
 <p align="center">
-  <img src="./profile-card-decision-systems.jpg" alt="Conceptual visual of forecasting, optimization, uncertainty, and secure AI decision systems" width="100%" />
+  <img src="https://www.gitskins.com/api/section/stack?username=hossiendehghan989&theme=matrix&style=aura" alt="Tech stack — GitSkins Matrix" width="100%" />
 </p>
 
-## 🛠️ Tech stack
+## $ github-activity
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,linux,git,docker,fastapi,pytorch,tensorflow,sklearn,postgres,vscode,githubactions&theme=dark&perLine=7" alt="Python, C++, C, Linux, Git, Docker, FastAPI, PyTorch, TensorFlow, scikit-learn, PostgreSQL, VS Code, GitHub Actions" />
+  <img src="https://www.gitskins.com/api/section/stats?username=hossiendehghan989&theme=matrix&style=aura" alt="GitHub stats — GitSkins Matrix" width="100%" />
 </p>
 
-## 📊 GitHub activity
-
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=hossiendehghan989&theme=github_dark" alt="GitHub stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hossiendehghan989&theme=github_dark" alt="Top languages" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=hossiendehghan989&theme=matrix&style=aura" alt="Contribution heatmap — GitSkins Matrix" width="100%" />
 </p>
 
 <details>
@@ -126,7 +123,7 @@ I value clear problem framing, trustworthy data, honest evaluation, and maintain
 
 </details>
 
-## 🤝 Work with me
+## $ work-with-me
 
 I am open to thoughtful collaboration on applied AI, energy intelligence, forecasting, optimization, and transparent decision-support systems.
 
@@ -141,5 +138,3 @@ Please include a concrete use case, data boundary, metric, or reproducible examp
 <p align="center">
   <a href="https://github.com/hossiendehghan989?tab=repositories"><strong>Explore all repositories →</strong></a>
 </p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" width="100%" />
