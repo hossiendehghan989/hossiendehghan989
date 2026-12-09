@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=hossiendehghan989&theme=matrix&style=aura&avatar=https%3A%2F%2Fwww.gitskins.com%2Fapi%2Favatar%3Fusername%3Dhossiendehghan989%26theme%3Dmatrix%26family%3Doriginal%26originalVariant%3D1" alt="Hossein Dehghan — GitSkins Matrix persona card" width="100%" />
+  <img src="./persona-card-matrix.png" alt="Hossein Dehghan — Matrix persona card" width="100%" />
 </p>
 
 <p align="center">
@@ -87,17 +87,13 @@ I also contribute detailed, evidence-based reviews of open-source AI tooling, se
 ## $ tech-stack
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=hossiendehghan989&theme=matrix&style=aura" alt="Tech stack — GitSkins Matrix" width="100%" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,linux,git,docker,fastapi,pytorch,tensorflow,sklearn,postgres,vscode,githubactions&theme=dark&perLine=7" alt="Python, C++, C, Linux, Git, Docker, FastAPI, PyTorch, TensorFlow, scikit-learn, PostgreSQL, VS Code, GitHub Actions" width="100%" />
 </p>
 
 ## $ github-activity
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=hossiendehghan989&theme=matrix&style=aura" alt="GitHub stats — GitSkins Matrix" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=hossiendehghan989&theme=matrix&style=aura" alt="Contribution heatmap — GitSkins Matrix" width="100%" />
+  <img src="./stats-card-matrix.png" alt="GitHub stats — Matrix" width="100%" />
 </p>
 
 <details>
