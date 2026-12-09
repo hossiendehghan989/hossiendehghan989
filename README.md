@@ -8,7 +8,7 @@ I work at the intersection of **forecasting, optimization, financial modeling, a
 
 
 <p align="center">
-  <img src="./profile-banner-optimized-960-24f.gif" alt="Abstract AI, energy systems, and industrial decision intelligence banner" width="100%" />
+  <img src="./profile-banner-animated-24f.gif" alt="Abstract AI, energy systems, and industrial decision intelligence banner" width="100%" />
 </p>
 
 ## What I build
