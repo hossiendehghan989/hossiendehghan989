@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=HOSSEIN%20DEHGHAN&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=AI%20%26%20SYSTEMS%20ENGINEER&descSize=16&descAlignY=55&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=HOSSEIN%20DEHGHAN&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=AI%20AND%20SYSTEMS%20ENGINEER&descSize=16&descAlignY=55&animation=fadeIn" width="100%" />
 
 <p align="center">
   <img src="./profile-banner-animated-24f.gif" alt="Abstract AI, energy systems, and industrial decision intelligence banner" width="100%" />
