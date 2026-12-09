@@ -100,8 +100,8 @@ I also contribute detailed, evidence-based reviews of open-source AI tooling, se
 ## GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hossiendehghan989&show_icons=true&bg_color=071A2B&title_color=F4B942&text_color=9FE7E0&icon_color=F4B942&hide_border=true" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hossiendehghan989&layout=compact&bg_color=071A2B&title_color=F4B942&text_color=9FE7E0&hide_border=true" alt="Top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=hossiendehghan989&theme=github_dark" alt="GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hossiendehghan989&theme=github_dark" alt="Top languages" />
 </p>
 
 <details>
